@@ -7,13 +7,13 @@
   },
   {
     "full_name": "fccview/jotty",
-    "stargazers_count": 2071,
-    "open_issues_count": 48,
+    "stargazers_count": 2073,
+    "open_issues_count": 50,
     "forks_count": 124
   },
   {
     "full_name": "bagisto/nextjs-commerce",
-    "stargazers_count": 6571,
+    "stargazers_count": 6592,
     "open_issues_count": 0,
     "forks_count": 123
   },
@@ -31,15 +31,15 @@
   },
   {
     "full_name": "twentyhq/twenty",
-    "stargazers_count": 62556,
-    "open_issues_count": 187,
-    "forks_count": 10538
+    "stargazers_count": 62697,
+    "open_issues_count": 191,
+    "forks_count": 10572
   },
   {
     "full_name": "ghostfolio/ghostfolio",
-    "stargazers_count": 9890,
-    "open_issues_count": 380,
-    "forks_count": 1478
+    "stargazers_count": 9897,
+    "open_issues_count": 393,
+    "forks_count": 1480
   },
   {
     "full_name": "saulsharma/apple-news-ui",
@@ -51,7 +51,7 @@
     "full_name": "steven-tey/novel",
     "stargazers_count": 16473,
     "open_issues_count": 121,
-    "forks_count": 1371
+    "forks_count": 1370
   },
   {
     "full_name": "growitrapid/site-main",
@@ -75,7 +75,7 @@
     "full_name": "andrewyng/aisuite",
     "stargazers_count": 16499,
     "open_issues_count": 192,
-    "forks_count": 1757
+    "forks_count": 1754
   },
   {
     "full_name": "jscottsmith/react-scroll-parallax-examples",
@@ -87,7 +87,7 @@
     "full_name": "sendgrid/email-templates",
     "stargazers_count": 853,
     "open_issues_count": 29,
-    "forks_count": 929
+    "forks_count": 928
   },
   {
     "full_name": "vercel/shirt-shop",
@@ -97,8 +97,8 @@
   },
   {
     "full_name": "crowi/crowi",
-    "stargazers_count": 1103,
-    "open_issues_count": 5,
+    "stargazers_count": 1104,
+    "open_issues_count": 7,
     "forks_count": 165
   },
   {
@@ -121,7 +121,7 @@
   },
   {
     "full_name": "mrbajaj/books",
-    "stargazers_count": 661,
+    "stargazers_count": 663,
     "open_issues_count": 2,
     "forks_count": 357
   },
@@ -133,15 +133,15 @@
   },
   {
     "full_name": "karanpratapsingh/system-design",
-    "stargazers_count": 47517,
+    "stargazers_count": 47562,
     "open_issues_count": 6,
-    "forks_count": 6193
+    "forks_count": 6197
   },
   {
     "full_name": "TUM-Dev/gocast",
-    "stargazers_count": 265,
+    "stargazers_count": 264,
     "open_issues_count": 85,
-    "forks_count": 71
+    "forks_count": 72
   },
   {
     "full_name": "olivierlarose/zoom-parallax",
@@ -165,18 +165,18 @@
     "full_name": "mailchimp/email-blueprints",
     "stargazers_count": 7025,
     "open_issues_count": 36,
-    "forks_count": 2671
+    "forks_count": 2669
   },
   {
     "full_name": "nodejs/docker-node",
-    "stargazers_count": 8602,
+    "stargazers_count": 8599,
     "open_issues_count": 40,
     "forks_count": 1981
   },
   {
     "full_name": "rust-lang/rust",
-    "stargazers_count": 121969,
-    "open_issues_count": 12804,
-    "forks_count": 16248
+    "stargazers_count": 122057,
+    "open_issues_count": 12835,
+    "forks_count": 16228
   }
 ]
